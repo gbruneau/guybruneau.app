@@ -37,6 +37,35 @@ h1 {
   margin-top: 0.25rem;
 }
 
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.icon-sun {
+  display: none;
+}
+
 .lang-switch {
   display: flex;
   gap: 0.25rem;
@@ -115,7 +144,8 @@ h1 {
     color: #aaa;
   }
 
-  .lang-switch button {
+  .lang-switch button,
+  .theme-toggle {
     border-color: #444;
   }
 
@@ -130,4 +160,82 @@ h1 {
   .app-icon {
     color: #4a9eff;
   }
+
+  .icon-moon {
+    display: none;
+  }
+
+  .icon-sun {
+    display: block;
+  }
+}
+
+:root[data-theme="dark"] body {
+  color: #eee;
+  background: #111;
+}
+
+:root[data-theme="dark"] .subtitle,
+:root[data-theme="dark"] .app-desc {
+  color: #aaa;
+}
+
+:root[data-theme="dark"] .lang-switch button,
+:root[data-theme="dark"] .theme-toggle {
+  border-color: #444;
+}
+
+:root[data-theme="dark"] .app-card {
+  border-color: #333;
+}
+
+:root[data-theme="dark"] .app-card:hover {
+  border-color: #4a9eff;
+}
+
+:root[data-theme="dark"] .app-icon {
+  color: #4a9eff;
+}
+
+:root[data-theme="light"] body {
+  color: #111;
+  background: #fff;
+}
+
+:root[data-theme="light"] .subtitle,
+:root[data-theme="light"] .app-desc {
+  color: #555;
+}
+
+:root[data-theme="light"] .lang-switch button,
+:root[data-theme="light"] .theme-toggle {
+  border-color: #ccc;
+}
+
+:root[data-theme="light"] .app-card {
+  border-color: #ddd;
+}
+
+:root[data-theme="light"] .app-card:hover {
+  border-color: #0171d5;
+}
+
+:root[data-theme="light"] .app-icon {
+  color: #0171d5;
+}
+
+:root[data-theme="dark"] .icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .icon-sun {
+  display: block;
+}
+
+:root[data-theme="light"] .icon-moon {
+  display: block;
+}
+
+:root[data-theme="light"] .icon-sun {
+  display: none;
 }

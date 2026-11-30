@@ -68,3 +68,24 @@ document.querySelectorAll('.lang-switch button').forEach((button) => {
     applyLang(currentLang);
   });
 });
+
+const THEME_STORAGE_KEY = 'theme';
+
+function detectTheme() {
+  const saved = localStorage.getItem(THEME_STORAGE_KEY);
+  if (saved === 'dark' || saved === 'light') return saved;
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+}
+
+let currentTheme = detectTheme();
+applyTheme(currentTheme);
+
+document.querySelector('.theme-toggle').addEventListener('click', () => {
+  currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+  localStorage.setItem(THEME_STORAGE_KEY, currentTheme);
+  applyTheme(currentTheme);
+});
