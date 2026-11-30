@@ -1,0 +1,95 @@
+body {
+    background-color: black;
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: darkgrey;
+}
+
+#e4a,
+#e4b {
+    position: fixed;
+    width: 20dvw;
+    height: 20dvw;
+    top: 8dvh;
+    font-size: 30dvw;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+#e4a {
+    left: 20dvw;
+}
+
+#e4b {
+    left: 60dvw;
+}
+
+#iHal {
+    position: fixed;
+    width: 20dvw;
+    height: 20dvw;
+    left: 40dvw;
+}
+
+#mDave {
+    position: fixed;
+    width: 100dvw;
+    top: 10px;
+    text-align: center;
+}
+
+#mGuy {
+    position: fixed;
+    width: 100dvw;
+    height: 10dvh;
+    text-align: center;
+    color: #0171d5;
+}
+
+@media only screen and (orientation: portrait) {
+    #iHal {
+        top: 14dvh;
+    }
+
+    #mDave {
+        font-size: 6dvw;
+        height: 100dvh;
+    }
+
+    #mGuy {
+        font-size: 7dvw;
+        top: 35dvh;
+    }
+}
+
+@media only screen and (orientation: landscape) {
+    #iHal {
+        top: 24dvh;
+    }
+
+    #mDave {
+        font-size: 5dvh;
+        height: 50dvh;
+    }
+
+    #mGuy {
+        font-size: 3dvw;
+        bottom: 10px;
+    }
+}
+
+a:link,
+a:visited,
+a:active {
+    color: #0171d5;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    background-color: transparent;
+    text-decoration: underline;
+}
