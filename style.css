@@ -9,15 +9,125 @@ body {
   background: #fff;
 }
 
+header,
 main {
-  max-width: 640px;
-  margin: 10vh auto;
+  max-width: 900px;
+  margin: 0 auto;
   padding: 0 1.5rem;
+}
+
+header {
+  margin-top: 8vh;
+}
+
+.header-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+h1 {
+  font-size: 1.75rem;
+}
+
+.subtitle {
+  color: #555;
+  margin-top: 0.25rem;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.lang-switch button {
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.lang-switch button.active {
+  background: #0171d5;
+  border-color: #0171d5;
+  color: #fff;
+}
+
+.apps {
+  margin-top: 4vh;
+  margin-bottom: 8vh;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.app-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.app-card:hover {
+  border-color: #0171d5;
+  transform: translateY(-2px);
+}
+
+.app-icon {
+  width: 28px;
+  height: 28px;
+  color: #0171d5;
+}
+
+.app-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.app-name {
+  font-weight: 600;
+}
+
+.app-desc {
+  font-size: 0.85rem;
+  color: #555;
 }
 
 @media (prefers-color-scheme: dark) {
   body {
     color: #eee;
     background: #111;
+  }
+
+  .subtitle,
+  .app-desc {
+    color: #aaa;
+  }
+
+  .lang-switch button {
+    border-color: #444;
+  }
+
+  .app-card {
+    border-color: #333;
+  }
+
+  .app-card:hover {
+    border-color: #4a9eff;
+  }
+
+  .app-icon {
+    color: #4a9eff;
   }
 }

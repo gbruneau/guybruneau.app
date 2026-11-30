@@ -1,0 +1,61 @@
+const translations = {
+  en: {
+    subtitle: 'A collection of small tools and references.',
+    archimate32: 'Visual reference for the ArchiMate 3.2 notation.',
+    archimate4: 'Cheat sheet for the ArchiMate 4 notation.',
+    cartepapa: "Interactive map tracing Gustave Bruneau's World War II journey.",
+    lorem: 'Lorem ipsum placeholder text generator.',
+    oblique: 'Oblique Strategies: creative prompt cards by Brian Eno and Peter Schmidt.',
+    scale: 'Compare real-world sizes by scaling objects up or down.',
+  },
+  fr: {
+    subtitle: "Une collection de petits outils et de références.",
+    archimate32: 'Référence visuelle pour la notation ArchiMate 3.2.',
+    archimate4: 'Aide-mémoire pour la notation ArchiMate 4.',
+    cartepapa: 'Carte interactive retraçant le parcours de Gustave Bruneau pendant la Seconde Guerre mondiale.',
+    lorem: 'Générateur de texte de remplissage lorem ipsum.',
+    oblique: "Stratégies obliques : cartes d'inspiration créative de Brian Eno et Peter Schmidt.",
+    scale: "Comparez des tailles réelles en mettant des objets à l'échelle.",
+  },
+  es: {
+    subtitle: 'Una colección de pequeñas herramientas y referencias.',
+    archimate32: 'Referencia visual para la notación ArchiMate 3.2.',
+    archimate4: 'Chuleta de referencia para la notación ArchiMate 4.',
+    cartepapa: 'Mapa interactivo que traza el recorrido de Gustave Bruneau durante la Segunda Guerra Mundial.',
+    lorem: 'Generador de texto de relleno lorem ipsum.',
+    oblique: 'Estrategias oblicuas: tarjetas de inspiración creativa de Brian Eno y Peter Schmidt.',
+    scale: 'Compara tamaños reales escalando objetos.',
+  },
+};
+
+const SUPPORTED_LANGS = Object.keys(translations);
+const STORAGE_KEY = 'lang';
+
+function detectLang() {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+  const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  return SUPPORTED_LANGS.includes(browserLang) ? browserLang : 'en';
+}
+
+function applyLang(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const key = el.getAttribute('data-i18n');
+    el.textContent = translations[lang][key] ?? translations.en[key];
+  });
+  document.querySelectorAll('.lang-switch button').forEach((button) => {
+    button.classList.toggle('active', button.dataset.lang === lang);
+  });
+}
+
+let currentLang = detectLang();
+applyLang(currentLang);
+
+document.querySelectorAll('.lang-switch button').forEach((button) => {
+  button.addEventListener('click', () => {
+    currentLang = button.dataset.lang;
+    localStorage.setItem(STORAGE_KEY, currentLang);
+    applyLang(currentLang);
+  });
+});
