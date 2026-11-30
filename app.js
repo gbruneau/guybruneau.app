@@ -2,6 +2,7 @@ const translations = {
   en: {
     subtitle: 'A collection of small tools and references.',
     bestmap: 'Combine multiple map sources in a single application.',
+    colorpkr: 'Pick and manage color palettes with multiple tools.',
     archimate32: 'Visual reference for the ArchiMate 3.2 notation.',
     archimate4: 'Cheat sheet for the ArchiMate 4 notation.',
     cartepapa: "Interactive map tracing Gustave Bruneau's World War II journey.",
@@ -12,6 +13,7 @@ const translations = {
   fr: {
     subtitle: "Une collection de petits outils et de références.",
     bestmap: "Combine plusieurs sources de cartes dans une seule application.",
+    colorpkr: "Choisissez et gérez des palettes de couleurs avec plusieurs outils.",
     archimate32: 'Référence visuelle pour la notation ArchiMate 3.2.',
     archimate4: 'Aide-mémoire pour la notation ArchiMate 4.',
     cartepapa: 'Carte interactive retraçant le parcours de Gustave Bruneau pendant la Seconde Guerre mondiale.',
@@ -22,6 +24,7 @@ const translations = {
   es: {
     subtitle: 'Una colección de pequeñas herramientas y referencias.',
     bestmap: 'Combina varias fuentes de mapas en una sola aplicación.',
+    colorpkr: 'Elige y gestiona paletas de colores con varias herramientas.',
     archimate32: 'Referencia visual para la notación ArchiMate 3.2.',
     archimate4: 'Chuleta de referencia para la notación ArchiMate 4.',
     cartepapa: 'Mapa interactivo que traza el recorrido de Gustave Bruneau durante la Segunda Guerra Mundial.',
