@@ -10,6 +10,7 @@ const translations = {
     lorem: 'Lorem ipsum placeholder text generator.',
     oblique: 'Oblique Strategies: creative prompt cards by Brian Eno and Peter Schmidt.',
     scale: 'Compare real-world sizes by scaling objects up or down.',
+    lifehex: 'Game of Life on an endless plane of hexagons.',
   },
   fr: {
     subtitle: "Une collection de petits outils et de références.",
@@ -22,6 +23,7 @@ const translations = {
     lorem: 'Générateur de texte de remplissage lorem ipsum.',
     oblique: "Stratégies obliques : cartes d'inspiration créative de Brian Eno et Peter Schmidt.",
     scale: "Comparez des tailles réelles en mettant des objets à l'échelle.",
+    lifehex: "Jeu de la vie sur un plan infini d'hexagones.",
   },
   es: {
     subtitle: 'Una colección de pequeñas herramientas y referencias.',
@@ -34,6 +36,7 @@ const translations = {
     lorem: 'Generador de texto de relleno lorem ipsum.',
     oblique: 'Estrategias oblicuas: tarjetas de inspiración creativa de Brian Eno y Peter Schmidt.',
     scale: 'Compara tamaños reales escalando objetos.',
+    lifehex: 'Juego de la vida en un plano infinito de hexágonos.',
   },
 };
 
