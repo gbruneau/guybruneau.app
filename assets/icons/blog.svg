@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 -12.5 220 220">
+  <title>La lanterne de Québec</title>
+  <!-- The blog logo for browser tabs: clean edges (no worn-ink filter), which
+       reads better at 16 to 32 px, on a paper tile. -->
+  <rect x="9" y="-12.5" width="220" height="220" rx="36" fill="#eee6d1"/>
+  <!-- A 1920s (Art Deco) lantern with a sunburst of rays, in one ink, with a
+       hand-printed look: edges wobble a little and the ink breaks up in
+       places, like a worn rubber stamp or a woodcut. -->
+  <defs>
+    <clipPath id="disc"><circle cx="120" cy="120" r="104"/></clipPath>
+    <filter id="hand" x="-5%" y="-5%" width="110%" height="110%">
+      <!-- Wobbly edges -->
+      <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="11" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="wobbly"/>
+      <!-- Worn ink: small gaps where the paper shows through -->
+      <feTurbulence type="fractalNoise" baseFrequency=".3" numOctaves="3" seed="4" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.4" result="keep"/>
+      <feComposite in="wobbly" in2="keep" operator="in"/>
+    </filter>
+  </defs>
+  <g>
+
+  <g transform="rotate(15 120 120)">
+  <!-- Sunburst: long and short rays from the flame, alternating -->
+  <g clip-path="url(#disc)" fill="#1d2947">
+    <g id="rays">
+      <path d="M120 128 L116.5 8 L123.5 8 Z"/>
+      <path d="M120 128 L118 40 L122 40 Z" transform="rotate(15 120 128)"/>
+    </g>
+    <use href="#rays" transform="rotate(30 120 128)"/>
+    <use href="#rays" transform="rotate(60 120 128)"/>
+    <path d="M120 128 L116.5 8 L123.5 8 Z" transform="rotate(90 120 128)"/>
+    <use href="#rays" transform="rotate(-30 120 128)"/>
+    <use href="#rays" transform="rotate(-60 120 128)"/>
+    <use href="#rays" transform="rotate(-90 120 128)"/>
+  </g>
+
+  <!-- Halo behind the lantern, so the rays start clear of it -->
+  <ellipse cx="120" cy="132" rx="44" ry="66" fill="#eee6d1"/>
+
+  <!-- The pole it hangs from: an upright post down to the bottom of the logo, a bar with a ball at its end and
+       a curled brace, level (not turned with the swinging lantern). A paper
+       outline keeps it clear of the rays. -->
+  <g transform="rotate(-15 120 120)">
+    <g fill="none" stroke="#eee6d1" stroke-width="5" stroke-linejoin="round">
+      <path d="M25 48 V178 M30 54 L176 52.5 M30 70 C46 70 58 64 70 55"/>
+      <circle cx="181" cy="53" r="5"/>
+    </g>
+    <g fill="#1d2947">
+      <rect x="21" y="44" width="8" height="136" rx="2"/>
+      <path d="M29 50.5 L177 51.5 L177 55 L29 57.5 Z"/>
+      <circle cx="181.5" cy="53.2" r="5"/>
+    </g>
+    <path d="M29 72 C46 72 58 66 72 56" fill="none" stroke="#1d2947" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="44" cy="66" r="4" fill="none" stroke="#1d2947" stroke-width="2.4"/>
+  </g>
+
+  <!-- Lantern -->
+  <g fill="#1d2947">
+    <!-- Hanging ring and stem -->
+    <circle cx="120" cy="58" r="8" fill="none" stroke="#1d2947" stroke-width="3.5"/>
+    <rect x="117.5" y="65" width="5" height="8"/>
+    <!-- Stepped Deco roof -->
+    <path d="M110 73 H130 L134 79 H106 Z"/>
+    <path d="M100 79 H140 L150 92 H90 Z"/>
+    <rect x="86" y="92" width="68" height="5"/>
+    <!-- Glass: tapered frame with two mullions -->
+    <path d="M92 97 H148 L140 160 H100 Z" fill="#eee6d1" stroke="#1d2947" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M110 97 L113 160 M130 97 L127 160" stroke="#1d2947" stroke-width="2.5"/>
+    <!-- Stepped base -->
+    <rect x="96" y="160" width="48" height="6"/>
+    <path d="M102 166 H138 L132 174 H108 Z"/>
+    <rect x="114" y="174" width="12" height="5"/>
+  </g>
+
+  <!-- Flame and its glow lines -->
+  <path d="M120 106 C129 120 131 130 120 146 C109 130 111 120 120 106 Z" fill="#1d2947"/>
+  <path d="M120 120 C124 127 124 133 120 140 C116 133 116 127 120 120 Z" fill="#eee6d1"/>
+  </g>
+  </g>
+</svg>

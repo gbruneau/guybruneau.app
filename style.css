@@ -124,6 +124,19 @@ h1 {
   height: 100%;
 }
 
+/* Apps shown by their own favicon. */
+.app-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Cards kept in the page but not shown yet. */
+.app-card[hidden] {
+  display: none;
+}
+
 .app-name {
   font-weight: 600;
 }

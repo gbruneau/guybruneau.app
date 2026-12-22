@@ -11,6 +11,9 @@ const translations = {
     oblique: 'Oblique Strategies: creative prompt cards by Brian Eno and Peter Schmidt.',
     scale: 'Compare real-world sizes by scaling objects up or down.',
     lifehex: 'Game of Life on an endless plane of hexagons.',
+    blogName: 'The Quebec Lantern',
+    blog: 'My blog: science, history, maths, film, music and whatever else comes to mind.',
+    blogUrl: 'https://blog.guybruneau.app/',
   },
   fr: {
     subtitle: "Une collection de petits outils et de références.",
@@ -24,6 +27,9 @@ const translations = {
     oblique: "Stratégies obliques : cartes d'inspiration créative de Brian Eno et Peter Schmidt.",
     scale: "Comparez des tailles réelles en mettant des objets à l'échelle.",
     lifehex: "Jeu de la vie sur un plan infini d'hexagones.",
+    blogName: 'La lanterne de Québec',
+    blog: 'Mon blogue : sciences, histoire, maths, cinéma, musique et tout ce qui me passe par la tête.',
+    blogUrl: 'https://blog.guybruneau.app/fr/',
   },
   es: {
     subtitle: 'Una colección de pequeñas herramientas y referencias.',
@@ -37,6 +43,7 @@ const translations = {
     oblique: 'Estrategias oblicuas: tarjetas de inspiración creativa de Brian Eno y Peter Schmidt.',
     scale: 'Compara tamaños reales escalando objetos.',
     lifehex: 'Juego de la vida en un plano infinito de hexágonos.',
+    blog: 'Mi blog: ciencia, historia, matemáticas, cine, música y todo lo que se me ocurra.',
   },
 };
 
@@ -55,6 +62,10 @@ function applyLang(lang) {
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
     el.textContent = translations[lang][key] ?? translations.en[key];
+  });
+  document.querySelectorAll('[data-i18n-href]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-href');
+    el.href = translations[lang][key] ?? translations.en[key];
   });
   document.querySelectorAll('.lang-switch button').forEach((button) => {
     button.classList.toggle('active', button.dataset.lang === lang);
