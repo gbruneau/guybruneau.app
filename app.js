@@ -12,6 +12,7 @@ const translations = {
     scale: 'Compare real-world sizes by scaling objects up or down.',
     lifehex: 'Game of Life on an endless plane of hexagons.',
     achats: "Shopping list sorted by category, in the order of your store's aisles.",
+    grandeur: 'Your measurements at hand when you shop: furniture, windows, doors, rooms, shoe sizes…',
     blogName: 'The Quebec Lantern',
     blog: 'My blog: science, history, maths, film, music and whatever else comes to mind.',
     blogUrl: 'https://blog.guybruneau.app/',
@@ -29,6 +30,7 @@ const translations = {
     scale: "Comparez des tailles réelles en mettant des objets à l'échelle.",
     lifehex: "Jeu de la vie sur un plan infini d'hexagones.",
     achats: "Liste d'achats classée par catégorie, dans l'ordre des allées de votre magasin.",
+    grandeur: 'Vos mesures sous la main quand vous magasinez : meubles, fenêtres, portes, pièces, pointures…',
     blogName: 'La lanterne de Québec',
     blog: 'Mon blogue : sciences, histoire, maths, cinéma, musique et tout ce qui me passe par la tête.',
     blogUrl: 'https://blog.guybruneau.app/fr/',
@@ -46,6 +48,7 @@ const translations = {
     scale: 'Compara tamaños reales escalando objetos.',
     lifehex: 'Juego de la vida en un plano infinito de hexágonos.',
     achats: 'Lista de compras ordenada por categoría, en el orden de los pasillos de su tienda.',
+    grandeur: 'Sus medidas a mano cuando va de compras: muebles, ventanas, puertas, habitaciones, tallas…',
     blog: 'Mi blog: ciencia, historia, matemáticas, cine, música y todo lo que se me ocurra.',
   },
 };
