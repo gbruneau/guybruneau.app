@@ -265,3 +265,27 @@ h1 {
 :root[data-theme="light"] .icon-sun {
   display: none;
 }
+
+/* Support message and Ko-fi button under the apps (Ko-fi's red). */
+.support {
+  margin: 2.5rem 0 3rem;
+  text-align: center;
+}
+
+.support p {
+  margin-bottom: 0.75rem;
+}
+
+.kofi-btn {
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  background: #ff5e5b;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.kofi-btn:hover {
+  background: #e04844;
+}

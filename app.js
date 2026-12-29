@@ -16,6 +16,8 @@ const translations = {
     blogName: 'The Quebec Lantern',
     blog: 'My blog: science, history, maths, film, music and whatever else comes to mind.',
     blogUrl: 'https://blog.guybruneau.app/',
+    support: "These tools are free and ad-free. If you find them useful, please help support my work:",
+    supportBtn: "Support me on Ko-fi",
   },
   fr: {
     subtitle: "Une collection de petits outils et de références.",
@@ -34,6 +36,8 @@ const translations = {
     blogName: 'La lanterne de Québec',
     blog: 'Mon blogue : sciences, histoire, maths, cinéma, musique et tout ce qui me passe par la tête.',
     blogUrl: 'https://blog.guybruneau.app/fr/',
+    support: "Ces outils sont gratuits et sans publicité. S'ils vous sont utiles, aidez-moi à soutenir mon travail :",
+    supportBtn: "Soutenez-moi sur Ko-fi",
   },
   es: {
     subtitle: 'Una colección de pequeñas herramientas y referencias.',
@@ -50,6 +54,8 @@ const translations = {
     achats: 'Lista de compras ordenada por categoría, en el orden de los pasillos de su tienda.',
     grandeur: 'Sus medidas a mano cuando va de compras: muebles, ventanas, puertas, habitaciones, tallas…',
     blog: 'Mi blog: ciencia, historia, matemáticas, cine, música y todo lo que se me ocurra.',
+    support: "Estas herramientas son gratuitas y sin publicidad. Si te resultan útiles, ayúdame a apoyar mi trabajo:",
+    supportBtn: "Apóyame en Ko-fi",
   },
 };
 
