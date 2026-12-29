@@ -22,10 +22,23 @@ header {
 
 .header-top {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
+}
+
+/* The GB logo left of the name and the line under it. */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.brand-logo {
+  width: 3.5rem;
+  height: 3.5rem;
+  flex: none;
 }
 
 h1 {
